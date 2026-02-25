@@ -1,17 +1,135 @@
+.contenedor{
+    position: absolute;
+    top: 20px;
+    left: 200px;
+}
 .bigote{
     width: 100px;
     height: 100px;
+    left: 100px;
     border-radius: 50%;
-    color: black;
-    background-color: currentColor;
+    color: #0F1A12;
     position: absolute;
-
+    box-shadow: 
+    100px 400px 0 0 currentColor,
+    160px 400px 0 0 currentColor;
+}
+.bigote::before{
+    width: 120px;
+    height: 70px;
+    position: absolute;
+    content: '';
+    top: 372px;
+    left: 30px;
+    border-bottom: solid 105px currentColor;
+    border-radius: 0 0 0 100%;
+    transform: rotate(-40deg);  
 }
 .bigote::after{
-    background-color: currentColor;
     position: absolute;
-    left: 20px;
+    content: '';
+    width: 120px;
+    height: 70px;
+    top: 372px;
+    left: 210px;
+    border-bottom: solid 105px currentColor;
+    border-radius: 0 0 100% 0;
+    transform: rotate(40deg); 
+}
+
+.rostro{
+    width: 500px;
+    height: 500px;
+    left: 50px;
+    top: 100px;
+    content: '';
+    background: #72C05D;
+    position: absolute;
+}
+.rostro::before{
+    width: 380px;
+    height: 380px;
+    top: 60px;
+    left: 60px;
+    position: absolute;
+    content: '';
+    background-color: #5CA647;
+}
+.rostro::after{
+    width: 60px;
+    height: 60px;
+    top: 0px;
+    left: 0px;
+    position: absolute;
+    content: '';
+    box-shadow:
+    200px 0 0 0 #5CA647,
+    0 250px 0 0 #5CA647,
+    200px 440px 0 0 #5CA647,
+    440px 300px 0 0 #5CA647;
+}
+.ojo{
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    left: 110px;
+    top: 220px;
+    background: #548846;
+}
+.ojo::after{
+    position: absolute;
+    content: '';
+    width: 130px;
+    height: 130px;
+    left: 250px;
+    background: #548846;
+}
+.ojo_detalle{
+    position: absolute;
+    width: 120px;
+    height: 70px;
+    top: 140px;
+    left: 70px;
+    border-bottom: solid 20px #0F1A12;
+    border-radius: 50% 50% 50% 50%;
+    transform: rotate(-20deg); 
+}
+.ojo_detalle::after{
+    position: absolute;
+    content: '';
+    width: 120px;
+    height: 70px;
     top: 120px;
-    width: 210px;
-    height: 120px;
+    left: 330px;
+    border-bottom: solid 20px #0F1A12;
+    border-radius: 50% 50% 50% 50%;
+    transform: rotate(-130deg); 
+}
+
+.sombrero{
+    width: 120px;
+    height: 80px;
+    left: 240px;
+    top: 0px; 
+    position: absolute;
+    background: #0F1A12;
+    border-radius: 50% 15% 0 0;
+}
+.sombrero::before{
+    width: 120px;
+    content: '';
+    height: 10px;
+    top: 80px; 
+    position: absolute;
+    background: #548846;
+}
+.sombrero::after{
+    width: 180px;
+    content: '';
+    height: 20px;
+    left: -30px;
+    top: 84px; 
+    position: absolute;
+    background: #0F1A12;
+    border-radius: 50% 50% 20% 20%;
 }
